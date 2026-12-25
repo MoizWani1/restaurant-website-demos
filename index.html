@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#161815">
+<title>Restaurant Website Concepts | Moeez Nabi Wani</title>
+<meta name="description" content="Six restaurant website design concepts, customized by Moeez Nabi Wani.">
+<style>
+:root{color-scheme:dark;--bg:#151815;--ink:#f4eee2;--dim:#a3aaa0;--accent:#e0b98b;--line:#343c34;--card:#20251f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#2d3627 0%,transparent 48%),var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #e0b98b;outline-offset:5px}header,main,footer{max-width:1100px;margin:auto;padding:24px 24px}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}header a{color:var(--accent)}
+.hero{padding:43px 0 38px}.label{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--accent)}
+h1{font:clamp(2.8rem,8vw,5.9rem)/.99 Georgia,serif;margin:13px 0 20px;letter-spacing:-.05em;font-weight:400;max-width:800px}h1 em{color:var(--accent);font-weight:400}
+.hero p{max-width:650px;color:var(--dim);font-size:1.05rem;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.concept{border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .2s,border-color .2s}.concept:hover{transform:translateY(-4px);border-color:var(--accent)}
+.art{position:relative;height:176px;overflow:hidden;background:var(--tone);isolation:isolate;display:grid;place-items:center;text-align:center;color:var(--art-text)}.art:before,.art:after{content:"";position:absolute;z-index:-1;inset:15px;border:1px solid color-mix(in srgb,var(--art-text) 30%,transparent);border-radius:50% 50% 0 0}.art:after{inset:27px;opacity:.6}.art .pic{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2}.art .pic+span{z-index:1}.art span{font:italic 2.15rem/1 Georgia,serif;padding:17px;background:color-mix(in srgb,var(--tone) 88%,transparent);border-radius:4px;box-shadow:0 0 0 15px color-mix(in srgb,var(--tone) 55%,transparent)}.num{position:absolute;left:14px;top:13px;font-size:10px;font-weight:700;letter-spacing:.12em}
+.info{padding:21px;display:flex;flex-direction:column;flex:1}.type{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h2{font:1.62rem/1.15 Georgia,serif;margin:7px 0 9px;font-weight:400}.info p{color:var(--dim);font-size:14px;line-height:1.55;margin:0 0 18px;min-height:44px}.open{border-top:1px solid var(--line);padding-top:13px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;color:var(--ink)}.arr{color:var(--accent);font-size:18px}
+.note{margin-top:26px;display:flex;gap:22px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:23px 0;color:var(--dim);font-size:13px}.note a{color:var(--accent);font-weight:600;white-space:nowrap}footer{font-size:12px;color:var(--dim);padding-top:0}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){header,main,footer{padding:18px 17px}header{font-size:11px;letter-spacing:.08em}.hero{padding:38px 0 27px}.cards{grid-template-columns:1fr;gap:14px}.art{height:165px}.note{flex-direction:column;align-items:flex-start;gap:9px}.info p{min-height:0}}
+@media(prefers-reduced-motion:reduce){.concept{transition:none}html{scroll-behavior:auto}}
+.art .pic{filter:brightness(.66);object-position:center}.art:before,.art:after{display:none}.art span{background:rgba(17,20,17,.76);color:#f8eadb;box-shadow:none;font-size:2rem;text-shadow:0 1px 1px #000}.num{z-index:2;background:rgba(20,20,20,.72);padding:5px 8px;border-radius:5px;color:white}
+</style>
+</head>
+<body>
+<header><span>Restaurant web concepts</span><a href="https://moeeznabiwani.com" target="_blank" rel="noopener">Portfolio ↗</a></header>
+<main><section class="hero"><span class="label">A curated digital menu of ideas</span><h1>Make the first impression <em>delicious.</em></h1><p>Six distinctive website concepts for a new restaurant in Islamabad. Explore a style, imagine the experience, and choose a direction for your own brand.</p></section>
+<section class="cards" aria-label="Restaurant demo websites">
+<a class="concept" href="./ombrelle/index.html"><div class="art" style="--tone:#462d32;--art-text:#f5e5cf"><img class="pic" src="ombrelle/assets/photo-1693820206774-d4a769355142.jpg" alt="" loading="lazy" decoding="async"><b class="num">01</b><span>Ombrelle</span></div><div class="info"><div class="type">Editorial · Contemporary</div><h2>Ombrelle</h2><p>Atmospheric storytelling and a sophisticated dining experience.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+<a class="concept" href="./osteria/index.html"><div class="art" style="--tone:#4a2b1b;--art-text:#efc486"><img class="pic" src="osteria/assets/photo-1414235077428-338989a2e8c0.jpg" alt="" loading="lazy" decoding="async"><b class="num">02</b><span>Osteria Lume</span></div><div class="info"><div class="type">Fine dining · Warm & intimate</div><h2>Osteria Lume</h2><p>Elegant presentation with a browsable menu and welcoming ambience.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+<a class="concept" href="./ember/index.html"><div class="art" style="--tone:#b9a68f;--art-text:#2c3428"><img class="pic" src="ember/assets/photo-1509042239860-f550ce710b93.jpg" alt="" loading="lazy" decoding="async"><b class="num">03</b><span>Ember &amp; Oat</span></div><div class="info"><div class="type">Café · Coffee & brunch</div><h2>Ember &amp; Oat</h2><p>Cozy, contemporary café design with an engaging menu experience.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+<a class="concept" href="./grecko/index.html"><div class="art" style="--tone:#25484a;--art-text:#f4bc83"><img class="pic" src="grecko/assets/hero.webp" alt="" loading="lazy" decoding="async"><b class="num">04</b><span>Olive &amp; Hearth</span></div><div class="info"><div class="type">Casual · Family dining</div><h2>Olive &amp; Hearth</h2><p>A friendly multi-page restaurant concept featuring cuisine and ambience.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+<a class="concept" href="./caffe-aura/index.html"><div class="art" style="--tone:#bf9782;--art-text:#30221e"><img class="pic" src="caffe-aura/assets/hero.webp" alt="" loading="lazy" decoding="async"><b class="num">05</b><span>Caffè Aura</span></div><div class="info"><div class="type">Boutique café · Minimal</div><h2>Caffè Aura</h2><p>Clean, modern visuals and a café-first online presence.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+<a class="concept" href="./dinepro/index.html"><div class="art" style="--tone:#253225;--art-text:#f2cf93"><img class="pic" src="dinepro/assets/hero.webp" alt="" loading="lazy" decoding="async"><b class="num">06</b><span>Ember House</span></div><div class="info"><div class="type">Restaurant · Full service</div><h2>Ember House</h2><p>Classic restaurant layout with rich menu and reservation showcases.</p><div class="open">Explore demo <span class="arr">↗</span></div></div></a>
+</section>
+<div class="note"><span>These are fictional design demos for consultation; live ordering, payments and reservations would require backend integration.</span><a href="https://moeeznabiwani.com" target="_blank" rel="noopener">Let's build your restaurant website ↗</a></div>
+</main><footer>Customized and presented by Moeez Nabi Wani · Original template licenses and attribution retained in source.</footer>
+</body></html>
